@@ -4,8 +4,10 @@
 
 ### Hi there 👋
 
-- 🔭 I’m currently an undergraduate student at ACM Class, Shanghai Jiao Tong University, major in computer science.
-- 📫 How to reach me: zsq259@sjtu.edu.cn .
+- 🎓 I'm currently a PhD student in Computer Science at City University of Hong Kong.
+- 🎓 I received my B.Eng. in Computer Science from Shanghai Jiao Tong University, where I was a member of the ACM Honors Class.
+- 🔭 My research interests include LLM Agents, Planning, and Evaluation.
+- 📫 How to reach me: szhang2879-c@my.cityu.edu.hk
 - 🌐 My blog: [https://hastin-blog.cn](https://hastin-blog.cn).
 
 <p align="center"> 
